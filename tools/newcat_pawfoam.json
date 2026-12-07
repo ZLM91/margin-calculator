@@ -1,0 +1,13 @@
+{
+  "name": "宠物洁足泡沫 Paw Cleansing Foam（免冲洗泡沫+硅胶刷头）",
+  "icon": "🐾",
+  "key": "pawfoam",
+  "match": "洁足泡沫",
+  "ui_label": "宠物洁足泡沫",
+  "expect_per_batch": 18,
+  "batches": {
+    "1": "tools/pet_pawfoam_b1.txt",
+    "2": "tools/pet_pawfoam_b2.txt",
+    "3": "tools/pet_pawfoam_b3.txt"
+  }
+}

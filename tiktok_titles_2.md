@@ -155,27 +155,26 @@ A coat that stays flat after a bath — shampoo issue, not dryer issue #petshamp
 The 500ml sits steady on the shelf instead of tipping in the tub #petshampoo #bigbottle #pethacks | 500ml 放得住，不会在浴缸里东倒西歪 #宠物沐浴露 #大容量 #养狗技巧
 Once you switch to shampoo with the included brush, old bath routines feel slow #petshampoo #dogbrush #pethacks | 一旦换成带刷子的沐浴露，旧洗澡流程就显得慢 #宠物沐浴露 #送刷子
 
-### 🐾 宠物洗爪杯 Paw Cleaner Cup（杯体+清洗液一体）
+### 🐾 宠物洁足泡沫 Paw Cleansing Foam（免冲洗泡沫+硅胶刷头）
 
-Home from the park, cup at the door, couch still clean #pawcleaner #dogwalk #cleanhome | 出公园回到家，门口一杯，沙发还是干净的 #宠物洗爪杯 #遛狗 #居家清洁
-The cup is sized for the paw, not the whole dog #pawcleaner #pawcare #pethacks | 杯子是按爪子做的，不是按整只狗 #宠物洗爪杯 #爪部清洁 #养狗技巧
-Wet wipes tear on a big muddy paw — this does not #pawcleaner #muddypaws #bigdog | 湿巾擦大泥爪一擦就破，杯子不会 #宠物洗爪杯 #泥爪 #大型犬
-One cup, two dogs, no refilling between them #pawcleaner #multidog #quickclean | 一个杯两只狗，中间不用换水 #宠物洗爪杯 #多狗家庭 #快速清洁
-Cleaning liquid and cup in one box kills the guesswork #pawcleaner #bundle #readytouse | 清洗液和杯子一盒出，不用猜配什么 #宠物洗爪杯 #一体装 #开盖即用
-Snow salt on winter paws wiped before it hits the floor #pawcleaner #winterdog #dogwalk | 冬天爪上的融雪剂，落地前先清掉 #宠物洗爪杯 #冬季养狗 #遛狗
-A towel only smears the mud — the cup takes it off #pawcleaner #muddypaws #pethacks | 毛巾只是把泥抹匀，杯子才是带走 #宠物洗爪杯 #泥爪 #养狗技巧
-Standing at the door beats chasing a dog to the bathroom #pawcleaner #nobath #dogmom | 在门口站着解决，比追着狗去卫生间强 #宠物洗爪杯 #不用洗澡 #养狗日常
-Small dog, deep cup, dirty water stays below the wrist #pawcleaner #smalldog #pawcare | 小狗配深杯，脏水不会过腕线 #宠物洗爪杯 #小型犬 #爪部清洁
-Grass and gravel come out with one twist #pawcleaner #dogwalk #quickclean | 草屑石子，转一圈就出来 #宠物洗爪杯 #遛狗 #快速清洁
-Keeping it by the door turns cleanup into a habit #pawcleaner #cleanhome #pethacks | 放在门口，清洁就变成习惯 #宠物洗爪杯 #居家清洁 #养狗技巧
-Bath day can wait — the paws cannot #pawcleaner #nobath #dogwalk | 洗澡可以等等，爪子等不了 #宠物洗爪杯 #不用洗澡 #遛狗
-The mess goes out with the liquid, not onto the towel #pawcleaner #nomess #cleanhome | 脏跟着液体倒掉，不是蹭到毛巾上 #宠物洗爪杯 #不脏手 #居家清洁
-A dog that hates water still needs clean paws #pawcleaner #sensitivedog #pawcare | 怕水的狗，爪子也得干净 #宠物洗爪杯 #怕水的狗 #爪部清洁
-Trunk kit: water, towel, one paw cup #pawcleaner #cardog #traveldog | 后备箱三件套：水、毛巾、一个洗爪杯 #宠物洗爪杯 #车载 #带狗出门
-Dirt lines on the stairs stop at the doorway #pawcleaner #cleanfloor #dogwalk | 楼梯上的爪印，到门口就断了 #宠物洗爪杯 #地板干净 #遛狗
-Ten seconds a paw, forty seconds a dog #pawcleaner #quickclean #howto | 一只爪十秒，一只狗四十秒 #宠物洗爪杯 #快速清洁 #用法
-A paw cup lives on the floor by the door and earns its spot #pawcleaner #cleanhome #pethacks | 洗爪杯就放门口地上，占地儿但值 #宠物洗爪杯 #居家清洁 #养狗技巧
-Once you switch to a paw cleaner cup, the doorway becomes the cleanup spot #pawcleaner #quickclean #dogwalk | 一旦换成洗爪杯，门口就成了清洁点 #宠物洗爪杯 #快速清洁
+Home from the walk, foam at the door, couch still clean #pawfoam #dogwalk #cleanhome | 散步回家，门口泡沫伺候，沙发还是干净的 #宠物洁足泡沫 #遛狗 #居家清洁
+The brush is sized for a paw, not a whole dog #pawfoam #pawcare #pethacks | 刷头是按爪子做的，不是按整只狗 #宠物洁足泡沫 #爪部清洁 #养狗技巧
+Wet wipes tear on a muddy paw — foam does not #pawfoam #muddypaws #bigdog | 湿巾擦泥爪一擦就破，泡沫不会 #宠物洁足泡沫 #泥爪 #大型犬
+Foam and brush in one bottle — no extra steps #pawfoam #readytouse #pethacks | 泡沫和刷头一瓶搞定，不用多一步 #宠物洁足泡沫 #开盖即用 #养狗技巧
+Snow salt on winter paws handled before it hits the floor #pawfoam #winterdog #dogwalk | 冬天爪上的融雪剂，落地前先清掉 #宠物洁足泡沫 #冬季养狗 #遛狗
+A towel only smears mud — the brush takes it off #pawfoam #muddypaws #pethacks | 毛巾只是把泥抹匀，刷头才带走 #宠物洁足泡沫 #泥爪 #养狗技巧
+Standing at the door beats chasing a dog to the bathroom #pawfoam #nobath #dogmom | 门口站着解决，比追着狗去卫生间强 #宠物洁足泡沫 #不用洗澡 #养狗日常
+Small paws, big paws, one brush handles both #pawfoam #pawcare #multidog | 小爪大爪，一个刷头都够用 #宠物洁足泡沫 #爪部清洁 #多狗家庭
+Pump once, scrub the pads and toes, wipe dry #pawfoam #howto #pawcare | 按一下泡沫，刷脚垫和趾缝，擦干 #宠物洁足泡沫 #用法 #爪部清洁
+Cleaning at the door means no wet trail to the bathroom #pawfoam #cleanfloor #homebath | 在门口清，就没有一路水渍到卫生间 #宠物洁足泡沫 #地板干净 #在家清洁
+One pump of foam is enough for one paw #pawfoam #howto #quickclean | 按一下泡沫够洗一只爪 #宠物洁足泡沫 #用法 #快速清洁
+Bath day can wait — muddy paws cannot #pawfoam #nobath #dogwalk | 洗澡可以等，泥爪等不了 #宠物洁足泡沫 #不用洗澡 #遛狗
+Foam wipes off with a towel, no sink needed #pawfoam #nomess #cleanhome | 泡沫用毛巾擦掉就行，不用洗手池 #宠物洁足泡沫 #不脏手 #居家清洁
+A dog that hates water still tolerates the brush #pawfoam #sensitivedog #pawcare | 怕水的狗也能接受刷头 #宠物洁足泡沫 #怕水的狗 #爪部清洁
+Trunk kit: towel, foam bottle, done #pawfoam #cardog #traveldog | 后备箱备一瓶泡沫加毛巾就够了 #宠物洁足泡沫 #车载 #带狗出门
+Muddy paw prints on the stairs stop at the doorway #pawfoam #cleanfloor #dogwalk | 楼梯上的泥爪印，到门口就断了 #宠物洁足泡沫 #地板干净 #遛狗
+Ten seconds a paw, forty seconds a dog #pawfoam #quickclean #howto | 一只爪十秒，一只狗四十秒 #宠物洁足泡沫 #快速清洁 #用法
+For dogs and cats — one bottle covers both #pawfoam #dogsandcats #pethacks | 猫狗通用，一瓶全包 #宠物洁足泡沫 #猫狗通用 #养狗技巧
 
 ### 🪥 宠物清洁指套 Pet Finger Sleeves（牙齿/耳廓/眼角等小部位）
 
