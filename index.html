@@ -1152,7 +1152,7 @@ button:hover { background: #F0EDE6; }
   <div id="tiktokEmpty" style="text-align:center;padding:60px 20px;color:#999;">
     <div style="font-size:48px;margin-bottom:12px;">📝</div>
     <div style="font-size:15px;font-weight:500;margin-bottom:6px;">点击上方按钮加载 TikTok 文案文件</div>
-    <div style="font-size:12px;">支持 .md / .txt 格式，文案按日期每4天自动轮换（共3批，纯痛点：湿厕纸 / 旅行装 / 洗脸巾 / 婴儿湿巾 / 泥膜 / 洁面啫喱 / 宠物清洁手套 / 宠物沐浴露 / 宠物洁足泡沫 / 宠物清洁指套）；洁面啫喱、宠物清洁手套专用文案同步轮换；也可用 📂 手动选任意批次文件</div>
+    <div style="font-size:12px;">支持 .md / .txt 格式，进入此页自动加载当天批次，每4天自动轮换（共3批，纯痛点）；页面开着也会自动切批，无需手动操作；也可用 📂 手动选任意批次文件</div>
   </div>
 </div><!-- /tab-tiktok -->
 
@@ -2375,6 +2375,9 @@ function switchTab(tab) {
   if (tab === 'profit') {
     autoSyncProfitCsvMap();
     renderProfitDashboard();
+  }
+  if (tab === 'tiktok') {
+    autoLoadTiktokTitles(false);
   }
 }
 
@@ -7820,17 +7823,49 @@ function loadTiktokTitles(e) {
   reader.readAsText(file);
 }
 
+// ===== TikTok 文案自动轮换（统一批次计算 + 定时器）=====
+var TIKTOK_TOTAL_BATCHES = 3;   // 当前共 3 批；增减批次改这里
+var TIKTOK_DAYS_PER_BATCH = 4;  // 每 4 天切一批
+var TIKTOK_BASE_DATE = new Date(2026, 5, 1); // 2026-06-01 起算
+var _tiktokLoadedBatch = 0;     // 已加载的批次（防止重复加载）
+var _tiktokAutoLoaded = false;  // 本页是否已自动加载过
+
+function currentTiktokBatch() {
+  var diffDays = Math.floor((Date.now() - TIKTOK_BASE_DATE.getTime()) / 86400000);
+  if (diffDays < 0) diffDays = 0;
+  return (Math.floor(diffDays / TIKTOK_DAYS_PER_BATCH) % TIKTOK_TOTAL_BATCHES) + 1;
+}
+
+// 距离下一次切批还有几天（用于状态栏提示）
+function tiktokDaysUntilNextBatch() {
+  var diffDays = Math.floor((Date.now() - TIKTOK_BASE_DATE.getTime()) / 86400000);
+  if (diffDays < 0) diffDays = 0;
+  return TIKTOK_DAYS_PER_BATCH - (diffDays % TIKTOK_DAYS_PER_BATCH);
+}
+
+// 自动加载：跳转到文案Tab时调用；已加载同一批次则跳过（保留手动上传的内容）
+function autoLoadTiktokTitles(force) {
+  var cur = currentTiktokBatch();
+  // 批次已变 → 无论内容区状态如何都要重新取（覆盖旧的/手动上传的内容）
+  if (_tiktokLoadedBatch && cur !== _tiktokLoadedBatch) {
+    _tiktokAutoLoaded = true;
+    loadLatestTiktokTitles();
+    return;
+  }
+  if (!force && _tiktokAutoLoaded) return;
+  // 首次进入且内容区为空 → 自动取；用户已手动上传（内容区可见）则不覆盖
+  var content = document.getElementById('tiktokContent');
+  _tiktokAutoLoaded = true;
+  if (content && content.style.display !== 'none' && !force) return;
+  loadLatestTiktokTitles();
+}
+
 function loadLatestTiktokTitles() {
   var statusEl = document.getElementById('tiktokStatus');
   statusEl.textContent = '正在搜索最新文案...';
 
   // 按日期自动轮换：你推新批次后，打开页面按日期自动切到对应批次，每4天一轮（共3批）
-  var TOTAL_BATCHES = 3; // 当前共 3 个轮换批次（湿厕纸/旅行装/洗脸巾/泥膜/洁面啫喱/宠物清洁手套均为纯痛点文案，同批次轮播）；增减批次改这里即可
-  // —— 按日期自动轮换：每 4 天切一批（1→2→3→1 循环）——
-  var baseDate = new Date(2026, 5, 1); // 2026-06-01 起算
-  var diffDays = Math.floor((new Date().getTime() - baseDate.getTime()) / 86400000);
-  if (diffDays < 0) diffDays = 0;
-  var batchIndex = (Math.floor(diffDays / 4) % TOTAL_BATCHES) + 1; // 1-3 循环，每4天一轮
+  var batchIndex = currentTiktokBatch();
 
   // 批次文件（含湿厕纸/旅行湿厕纸/洗脸巾/牙膏/泥膜）+ 洁面啫喱 + 宠物清洁手套 专用批次文件
   var filesToLoad = [
@@ -7866,9 +7901,10 @@ function loadLatestTiktokTitles() {
           parseAndRenderTiktok(combined);
           var cleanserLoaded = results[1] ? ' + 洁面啫喱×1批' : '';
           var petLoaded = results[2] ? ' + 宠物清洁手套×1批' : '';
-          statusEl.textContent = '✅ 已加载文案批次 ' + batchIndex + '/' + TOTAL_BATCHES +
+          _tiktokLoadedBatch = batchIndex;
+          statusEl.textContent = '✅ 已加载文案批次 ' + batchIndex + '/' + TIKTOK_TOTAL_BATCHES +
             (batchSource ? '（' + batchSource + '）' : '') +
-            cleanserLoaded + petLoaded;
+            cleanserLoaded + petLoaded + ' · 下次切换还有 ' + tiktokDaysUntilNextBatch() + ' 天';
         } else {
           statusEl.textContent = '⚠️ 未找到文案文件，请使用 📂 按钮手动选择';
         }
@@ -10677,6 +10713,16 @@ switchTab = function(tab) {
   }
   updateWorldClock();
   setInterval(updateWorldClock, 1000);
+
+  // TikTok 文案跨批次自动切换：每 5 分钟检查一次日期批次
+  setInterval(function() {
+    var tab = document.getElementById('tab-tiktok');
+    if (!tab || !tab.classList.contains('active')) return; // 用户不在文案Tab时不打扰
+    var b = currentTiktokBatch();
+    if (_tiktokLoadedBatch && b !== _tiktokLoadedBatch) {
+      autoLoadTiktokTitles(true);
+    }
+  }, 5 * 60 * 1000);
 })();
 
 </script>
