@@ -8018,8 +8018,15 @@ function parseAndRenderTiktok(mdText) {
     }
   }
 
-  // 渲染
-  document.getElementById('tiktokDateTitle').textContent = currentDate ? currentDate + ' · TikTok 视频标题文案' : 'TikTok 视频标题文案';
+  // 渲染：标题显示"当前批次 + 生效日期区间"，而不是 md 文件里写死的生成日期
+  var batchNo = currentTiktokBatch();
+  var diffDays = Math.floor((Date.now() - TIKTOK_BASE_DATE.getTime()) / 86400000);
+  if (diffDays < 0) diffDays = 0;
+  var batchStart = new Date(TIKTOK_BASE_DATE.getTime() + Math.floor(diffDays / TIKTOK_DAYS_PER_BATCH) * TIKTOK_DAYS_PER_BATCH * 86400000);
+  var batchEnd = new Date(batchStart.getTime() + (TIKTOK_DAYS_PER_BATCH - 1) * 86400000);
+  function _fmtMD(d) { return (d.getMonth() + 1) + '/' + d.getDate(); }
+  document.getElementById('tiktokDateTitle').textContent = '文案批次 ' + batchNo + '/' + TIKTOK_TOTAL_BATCHES +
+    '（' + _fmtMD(batchStart) + '–' + _fmtMD(batchEnd) + ' 生效） · TikTok 视频标题文案';
   document.getElementById('tiktokEmpty').style.display = categories.length === 0 ? '' : 'none';
   document.getElementById('tiktokContent').style.display = categories.length > 0 ? '' : 'none';
 
