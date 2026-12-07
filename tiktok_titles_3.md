@@ -2,158 +2,150 @@
 
 ### 🧻 湿厕纸 Wet Wipes（日常款 · 益生菌）
 
-Dry paper cannot handle a loose stomach — it just spreads it #wipes #wetwips #toiletpaper | 拉肚子时干纸搞不定，只会越抹越开 #湿厕纸 #益生菌湿厕纸
-The shuffle walk after dry paper means you are not actually clean #wipes #wetwips #toiletpaper | 干纸擦完还在蹭来蹭去，说明根本没干净 #湿厕纸 #益生菌湿厕纸
-Dry paper leaves you raw when the day is long #wipes #wetwips #toiletpaper | 日子一长，干纸把你擦得生疼 #湿厕纸 #益生菌湿厕纸
-No moisture means pure friction — dry paper rubs you sore #wipes #wetwips #toiletpaper | 没有水分就是纯摩擦，干纸把你擦疼 #湿厕纸 #益生菌湿厕纸
-Dry paper cannot keep up with sweat and heat down there #wipes #wetwips #toiletpaper | 干纸跟不上下面的汗和热 #湿厕纸 #益生菌湿厕纸
-That not-fresh feeling at work? Dry paper never closed the deal #wipes #wetwips #toiletpaper | 上班时那股不清爽？干纸从没真正搞定 #湿厕纸 #益生菌湿厕纸
-Dry paper on hemorrhoids can leave a spot of blood #wipes #wetwips #toiletpaper | 干纸擦痔疮可能留下一点血 #湿厕纸 #益生菌湿厕纸
-A dry wipe at night never feels as clean as you want #wipes #wetwips #toiletpaper | 晚上干纸擦，总不如你想要得干净 #湿厕纸 #益生菌湿厕纸
-Dry paper skips the spots a wet one would catch #wipes #wetwips #toiletpaper | 干纸漏掉湿巾能擦到的地方 #湿厕纸 #益生菌湿厕纸
-You feel the grit because dry paper left residue behind #wipes #wetwips #toiletpaper | 你感觉得到沙粒感，因为干纸留了残留 #湿厕纸 #益生菌湿厕纸
-Dry paper is just a habit — your skin pays for it #wipes #wetwips #toiletpaper | 干纸只是习惯，皮肤替你买单 #湿厕纸 #益生菌湿厕纸
-Tight clothes plus dry paper equals chafe by noon #wipes #wetwips #toiletpaper | 紧身衣加干纸，中午就磨红了 #湿厕纸 #益生菌湿厕纸
-Dry paper cannot soothe — it only wipes and leaves #wipes #wetwips #toiletpaper | 干纸不会舒缓，擦完就走 #湿厕纸 #益生菌湿厕纸
-The second guess every time you stand up? Dry paper #wipes #wetwips #toiletpaper | 每次站起来都要再确认？干纸的锅 #湿厕纸 #益生菌湿厕纸
-Dry paper lets odor linger where wet would clear it #wipes #wetwips #toiletpaper | 干纸让味道留在湿巾能清掉的地方 #湿厕纸 #益生菌湿厕纸
-Elderly skin tears easier — dry paper is the wrong tool #wipes #wetwips #toiletpaper | 老人皮肤更易破，干纸用错了 #湿厕纸 #益生菌湿厕纸
-Dry paper never reaches the creases it should #wipes #wetwips #toiletpaper | 干纸从来够不到该够的褶皱 #湿厕纸 #益生菌湿厕纸
-You trust dry paper out of routine, not because it works #wipes #wetwips #toiletpaper | 你信干纸是出于习惯，不是因为它有用 #湿厕纸 #益生菌湿厕纸
-Once you switch to wet wipes, dry paper never feels like enough again #wipes #wetwips #toiletpaper | 一旦换成湿厕纸，干纸巾就再也不够用了 #湿厕纸 #日常
+Skipping the wipe and going straight to dry paper is why you feel unfinished #wipes #wetwips #toiletpaper | 跳过湿巾直接用干纸，就是觉得没擦净的原因 #湿厕纸 #日常款
+Dry paper needs a mirror check, wet wipes do not #wipes #wetwips #cleanfinish | 干纸擦完要对镜子检查，湿厕纸不用 #湿厕纸 #擦净
+Two-ply dry paper still leaves streaks you can see #wipes #toiletpaper #wetwips | 双层干纸还是会留看得见的痕迹 #湿厕纸 #益生菌湿厕纸
+Dry paper scrapes more than it cleans when you rush #wipes #sensitiveskin #wetwips | 赶时间时干纸刮得比擦得还多 #湿厕纸 #日常
+Wet wipes fold into a compact square that fits anywhere #wipes #wetwips #packing | 湿厕纸折成小方块，哪里都能放 #湿厕纸 #随身
+Dry paper balls up in your hand halfway through #wipes #toiletpaper #wetwips | 干纸擦到一半在手里揉成团 #湿厕纸 #日常款
+After the gym, dry paper is the last thing you want #wipes #gym #wetwips | 健身后最不想用的就是干纸 #湿厕纸 #运动
+A wet wipe works the same at home and away #wipes #wetwips #onthego | 湿厕纸在家和在外面一样好用 #湿厕纸 #出行
+Dry paper needs a trash can right next to the toilet #wipes #toiletpaper #homebath | 干纸要求垃圾桶就在马桶旁边 #湿厕纸 #居家
+Sensitive days call for a wipe, not more dry paper #wipes #sensitiveskin #wetwips | 敏感的时候需要湿巾，不是更多干纸 #湿厕纸 #日常
+Dry paper cannot handle a messy toddler #wipes #kids #parenting | 干纸对付不了弄得一团糟的小孩 #湿厕纸 #育儿
+A single wet wipe is easier than a whole roll of dry paper #wipes #wetwips #quickclean | 一张湿厕纸比一整卷干纸省事 #湿厕纸 #快速清洁
+Dry paper leaves your hands needing a wash afterwards #wipes #toiletpaper #wetwips | 干纸擦完手还得再洗一遍 #湿厕纸 #日常款
+Wet wipes stay moist until you open the pack #wipes #wetwips #packaging | 湿厕纸开封前一直是湿润的 #湿厕纸 #包装
+Dry paper gets stuck in the roll holder at the worst time #wipes #toiletpaper #homebath | 干纸总在最不该卡的时候卡在架子上 #湿厕纸 #居家
+One wipe in the bag beats hunting for paper in a public restroom #wipes #wetwips #onthego | 包里放一张，胜过在公厕找纸 #湿厕纸 #随身
+Dry paper leaves a rough feeling that lasts #wipes #sensitiveskin #wetwips | 干纸留下的粗糙感会持续很久 #湿厕纸 #益生菌湿厕纸
+Wet wipes make a quick clean actually quick #wipes #wetwips #quickclean | 湿厕纸让快速清洁真的快 #湿厕纸 #日常款
 
 ### 🧻✈️ 旅行装湿厕纸 Travel Wet Wipes（金盏花 · Marigold）
 
-Overnight flight, dry paper only — you land feeling grimy #wipes #wetwips #toiletpaper #travelsize | 红眼航班只有干纸，落地浑身不对劲 #湿厕纸 #旅行装湿厕纸
-The highway rest area paper is coarse and thin #wipes #wetwips #toiletpaper #travelsize | 高速服务区厕纸又粗又薄 #湿厕纸 #旅行装湿厕纸
-A weekend trip and hotel paper runs out fast #wipes #wetwips #toiletpaper #travelsize | 周末出行，酒店纸很快用完 #湿厕纸 #旅行装湿厕纸
-Public stalls in a new city — paper unknown #wipes #wetwips #toiletpaper #travelsize | 陌生城市的公共隔间，纸来历不明 #湿厕纸 #旅行装湿厕纸
-Theme park bathrooms are packed and paper is rough #wipes #wetwips #toiletpaper #travelsize | 主题乐园厕所人挤人纸还糙 #湿厕纸 #旅行装湿厕纸
-You share a bathroom with strangers on the road #wipes #wetwips #toiletpaper #travelsize | 出门在外和陌生人共用浴室 #湿厕纸 #旅行装湿厕纸
-Thin packs fit the bag but tear at the seal #wipes #wetwips #toiletpaper #travelsize | 小包塞得进包，封口却易破 #湿厕纸 #旅行装湿厕纸
-The rental apartment paper is whoever left it #wipes #wetwips #toiletpaper #travelsize | 出租公寓的纸是上个人留的 #湿厕纸 #旅行装湿厕纸
-A long day out, no proper clean till home #wipes #wetwips #toiletpaper #travelsize | 出门一整天，回家才真正干净 #湿厕纸 #旅行装湿厕纸
-Airport lines are long and the paper is worse #wipes #wetwips #toiletpaper #travelsize | 机场排队长，纸还更差 #湿厕纸 #旅行装湿厕纸
-The campsite has no soft option at all #wipes #wetwips #toiletpaper #travelsize | 营地根本没有柔软选择 #湿厕纸 #旅行装湿厕纸
-You cannot control the paper at the next stop #wipes #wetwips #toiletpaper #travelsize | 你管不了下一站有什么纸 #湿厕纸 #旅行装湿厕纸
-Sweaty travel day and dry paper just rubs #wipes #wetwips #toiletpaper #travelsize | 旅途中暴汗，干纸只会蹭 #湿厕纸 #旅行装湿厕纸
-The bus terminal paper is touched all day #wipes #wetwips #toiletpaper #travelsize | 汽车站厕纸被摸一整天 #湿厕纸 #旅行装湿厕纸
-A quick trip still needs a clean you can trust #wipes #wetwips #toiletpaper #travelsize | 短途也要有信得过的干净 #湿厕纸 #旅行装湿厕纸
-Hotel paper is thin — it disappears in two wipes #wipes #wetwips #toiletpaper #travelsize | 酒店纸薄，两下就没了 #湿厕纸 #旅行装湿厕纸
-The trailhead toilet has no gentle choice #wipes #wetwips #toiletpaper #travelsize | 徒步起点厕所没有温和选项 #湿厕纸 #旅行装湿厕纸
-Bring your own or regret it at the worst time #wipes #wetwips #toiletpaper #travelsize | 自己带，否则在最糟时后悔 #湿厕纸 #旅行装湿厕纸
-Once you switch to travel wet wipes, you'll never go back to packing paper #wipes #wetwips #travelsize | 一旦换成旅行装湿厕纸，就再也不想带卷纸 #湿厕纸 #旅行装湿厕纸
+Calendula is printed on the pack, not hidden in the fine print #travelwipes #calendula #label | 金盏花印在包装上，不是藏在细则里 #旅行装湿厕纸 #金盏花 #成分表
+A travel pack weighs almost nothing in a handbag #travelwipes #packing #lightweight | 旅行装在手提包里几乎没重量 #旅行装湿厕纸 #随身
+Long bus rides and questionable restrooms go together #travelwipes #travel #onthego | 长途大巴和不太行的厕所总是搭在一起 #旅行装湿厕纸 #出行
+A compact pack fits the seat pocket on a plane #travelwipes #flight #packing | 小包装塞得进飞机座椅口袋 #旅行装湿厕纸 #出差
+Weekend bags have no room for a full roll #travelwipes #weekend #packing | 周末出行包里放不下整卷 #旅行装湿厕纸 #出行
+One pack goes through an entire trip without running out #travelwipes #value #travel | 一包能用完整个旅程 #旅行装湿厕纸 #耐用
+Marigold on the label, compact in the bag #travelwipes #calendula #design | 标签上是金盏花，包里是小巧身形 #旅行装湿厕纸 #金盏花
+Rest stops on a road trip are unpredictable #travelwipes #roadtrip #onthego | 自驾游的休息站状况难料 #旅行装湿厕纸 #出行
+A small pack slips into a jacket inner pocket #travelwipes #packing #onthego | 小包装滑进外套内袋 #旅行装湿厕纸 #随身
+Travel size means you can bring one for every bag #travelwipes #packing #value | 旅行装意味着每个包都能放一包 #旅行装湿厕纸 #出行
+Hotel paper is thin, travel wipes are not #travelwipes #hotel #wetwipes | 酒店的纸薄，旅行装湿厕纸不薄 #旅行装湿厕纸 #金盏花
+A day pack needs wipes that do not leak #travelwipes #packing #onthego | 日包里的湿厕纸不能漏 #旅行装湿厕纸 #随身
+Festival weekends and portable wipes make sense together #travelwipes #festival #onthego | 音乐节周末便携湿厕纸用得上 #旅行装湿厕纸 #出行
+One pack in the glove box solves roadside stops #travelwipes #roadtrip #car | 手套箱放一包，路边停车时用得上 #旅行装湿厕纸 #车载
+Calendula extract is listed right on the package #travelwipes #calendula #ingredients | 金盏花提取物直接列在包装上 #旅行装湿厕纸 #金盏花 #成分
+Small packs survive being squashed in a backpack #travelwipes #backpack #packing | 小包装在背包里被压也不怕 #旅行装湿厕纸 #户外
+An overnight bag always has space for one compact pack #travelwipes #weekend #packing | 过夜包总塞得下一小包 #旅行装湿厕纸 #出行
+Travel wipes are the kind of thing you miss when you forget them #travelwipes #travel #onthego | 旅行装是忘了才会想起的东西 #旅行装湿厕纸 #随身
 
 ### 🛀 一次性洗脸巾 Disposable Face Towels
 
-That tight breakout cluster is your towel's favorite corner #facialtowel #disposable #skincare | 那片反复长痘的地方，是毛巾最爱碰的角 #一次性洗脸巾 #护肤
-A towel hung in the bathroom never fully dries #facialtowel #disposable #skincare | 挂在浴室的毛巾从不彻底干 #一次性洗脸巾 #护肤
-You spend on serums then dry on a bacteria host #facialtowel #disposable #skincare | 你花精华钱，却擦在细菌宿主上 #一次性洗脸巾 #护肤
-The musty smell on your face is the towel, not your skin #facialtowel #disposable #skincare | 脸上的霉味是毛巾的，不是你的 #一次性洗脸巾 #护肤
-A week-old towel has more on it than you think #facialtowel #disposable #skincare | 用了一周的毛巾，上面的东西超你想 #一次性洗脸巾 #护肤
-Damp towel plus warm room equals odor by morning #facialtowel #disposable #skincare | 湿毛巾加温房，早上就有味 #一次性洗脸巾 #护肤
-Your face towel touches the floor more than you notice #facialtowel #disposable #skincare | 洗脸巾碰地的次数比你想多 #一次性洗脸巾 #护肤
-A dirty towel undoes the cleanse you just did #facialtowel #disposable #skincare | 脏毛巾抵消你刚做的清洁 #一次性洗脸巾 #护肤
-Sensitive skin flares from a towel it sees daily #facialtowel #disposable #skincare | 敏感肌被天天见的毛巾惹翻 #一次性洗脸巾 #护肤
-Towel fibers shed right where your pores are open #facialtowel #disposable #skincare | 毛巾掉屑正落在张开的毛孔上 #一次性洗脸巾 #护肤
-The hotel towel is someone else's leftover #facialtowel #disposable #skincare | 酒店毛巾是别人的剩货 #一次性洗脸巾 #护肤
-You reuse the gym towel because laundry is a hassle #facialtowel #disposable #skincare | 因为懒洗，健身毛巾反复用 #一次性洗脸巾 #护肤
-A rough towel turns cleansing into scratching #facialtowel #disposable #skincare | 糙毛巾把清洁变成刮伤 #一次性洗脸巾 #护肤
-Your clean routine ends on a towel full of yesterday #facialtowel #disposable #skincare | 你的清洁流程终结在满是昨天的毛巾 #一次性洗脸巾 #护肤
-The same towel for face and body mixes everything #facialtowel #disposable #skincare | 脸身同巾，什么都混一起 #一次性洗脸巾 #护肤
-A towel that smells is already too late #facialtowel #disposable #skincare | 毛巾有味就晚了 #一次性洗脸巾 #护肤
-You would not share a toothbrush — why a towel #facialtowel #disposable #skincare | 你不会共用牙刷，毛巾为何共用 #一次性洗脸巾 #护肤
-Fresh every time beats a towel you hope is clean #facialtowel #disposable #skincare | 每次都新，胜过指望毛巾干净 #一次性洗脸巾 #护肤
-Once you switch to disposable face towels, you'll never go back to the bathroom towel #facialtowel #disposable #skincare | 一旦换成一次性洗脸巾，就再也回不去浴室毛巾 #一次性洗脸巾 #护肤
+Towel rotation in a shared bathroom is hard to track #facetowels #disposable #family | 共用浴室的毛巾轮换很难跟踪 #一次性洗脸巾 #家庭
+A face towel is used once and thrown away — simple #facetowels #disposable #routine | 洗脸巾用一次就丢，简单 #一次性洗脸巾 #日常
+Wet towels in a closed bathroom develop a smell #facetowels #disposable #homebath | 密闭浴室里的湿毛巾会有味 #一次性洗脸巾 #居家
+Hotel towels are thick but not always fresh #facetowels #hotel #travel | 酒店毛巾厚，但不总是干净的 #一次性洗脸巾 #出行
+A disposable towel does not need a laundry basket #facetowels #disposable #homebath | 一次性洗脸巾不需要洗衣篮 #一次性洗脸巾 #居家
+Gym bag towels stay damp until you get home #facetowels #gym #disposable | 健身包里的毛巾到家都是潮的 #一次性洗脸巾 #运动
+Paper towel on a wet face leaves lint everywhere #facetowels #disposable #skincare | 厨房纸擦湿脸会留纸屑 #一次性洗脸巾 #洁面
+One towel per person means no sharing #facetowels #disposable #family | 一人一条，不用共用 #一次性洗脸巾 #家庭
+A stack of face towels takes less shelf space than five towels #facetowels #disposable #storage | 一叠洗脸巾比五条毛巾省地方 #一次性洗脸巾 #收纳
+Face towels work dry or damp #facetowels #disposable #howto | 洗脸巾干用湿用都行 #一次性洗脸巾 #用法
+Travel light with towels you do not need to pack back #facetowels #travel #packing | 带不用收回的毛巾，行李更轻 #一次性洗脸巾 #出行
+After a face mask, a fresh towel beats a used one #facetowels #skincare #disposable | 敷完面膜，新毛巾比用过的强 #一次性洗脸巾 #护肤
+A wet washcloth left on the sink is a mess #facetowels #homebath #disposable | 湿毛巾扔洗手台上是一团乱 #一次性洗脸巾 #居家
+Towels absorb product before it reaches your face #facetowels #skincare #disposable | 毛巾先吸走护肤品，脸没吸收到 #一次性洗脸巾 #护肤
+Disposable face towels are easy to pack for a hospital stay #facetowels #travel #packing | 住院时一次性洗脸巾好带 #一次性洗脸巾 #出行
+One towel for makeup removal, a new one for washing #facetowels #makeup #disposable | 卸妆用一张，洗脸换新的 #一次性洗脸巾 #卸妆
+Face towels dry faster than a terry towel #facetowels #disposable #homebath | 洗脸巾比毛圈毛巾干得快 #一次性洗脸巾 #居家
+No more guessing whose towel is whose #facetowels #family #disposable | 不用再猜哪条毛巾是谁的 #一次性洗脸巾 #家庭
 
-### 🦲 牙膏 Toothpaste（木糖醇 · 水合二氧化硅 · 烟酰胺）
+### 🦷 牙膏 Toothpaste（木糖醇 · 水合二氧化硅 · 烟酰胺）
 
-Coffee stains building up? Gentle hydrated silica buffs surface color without harsh scrubbing #toothpaste #dentalcare #oralcare | 咖啡渍越积越多？温和的水合二氧化硅磨走表面色不暴力刷 #牙膏 #口腔护理
-Yellow teeth make you hide your smile — daily brushing with silica can brighten over time #toothpaste #dentalcare #oralcare | 黄牙让你不敢笑——日常用水合二氧化硅刷牙能慢慢提亮 #牙膏 #口腔护理
-Morning breath before a meeting? Xylitol freshens at the source, sweet not sugary #toothpaste #dentalcare #oralcare | 开会前晨起口臭？木糖醇从源头清新，甜而不糖 #牙膏 #口腔护理
-Brushing makes gums bleed? Niacinamide formula is gentler on sensitive gums #toothpaste #dentalcare #oralcare | 刷牙牙龈出血？含烟酰胺配方对敏感牙龈更温柔 #牙膏 #口腔护理
-Hot or cold makes you wince? Niacinamide soothes daily sensitivity #toothpaste #dentalcare #oralcare | 冷热一碰就酸？烟酰胺日常舒缓敏感 #牙膏 #口腔护理
-Breath mints hide the problem — xylitol tackles it where it starts #toothpaste #dentalcare #oralcare | 薄荷糖掩盖问题——木糖醇从起点解决 #牙膏 #口腔护理
-Wine and coffee leave purple traces — silica gently lifts surface stains #toothpaste #dentalcare #oralcare | 红酒咖啡留紫痕——硅温和提走表面渍 #牙膏 #口腔护理
-Sensitive teeth need care, not pain — niacinamide toothpaste is kind every day #toothpaste #dentalcare #oralcare | 敏感牙要护理不是受罪——烟酰胺牙膏天天温柔 #牙膏 #口腔护理
-Bad breath ruins the first impression — xylitol fresh lasts past the brush #toothpaste #dentalcare #oralcare | 口臭毁掉第一印象——木糖醇清新刷完还持久 #牙膏 #口腔护理
-Strong mint burns and you brush less — xylitol is sweet-fresh with no burn #toothpaste #dentalcare #oralcare | 浓薄荷辣嘴刷得少——木糖醇甜清新不辣 #牙膏 #口腔护理
-Gums recede a little each year — gentle daily care matters, start now #toothpaste #dentalcare #oralcare | 牙龈每年退一点——日常温和护理很重要，现在开始 #牙膏 #口腔护理
-Smoker's stains won't budge with regular paste — silica buffs them gradually #toothpaste #dentalcare #oralcare | 烟渍普通牙膏搞不定——硅慢慢磨掉 #牙膏 #口腔护理
-After garlic or onions? Xylitol brings fresh breath back fast #toothpaste #dentalcare #oralcare | 吃完蒜葱？木糖醇快速找回清新口气 #牙膏 #口腔护理
-Enamel worries? Hydrated silica cleans without scratching #toothpaste #dentalcare #oralcare | 怕伤釉质？水合二氧化硅清洁不刮 #牙膏 #口腔护理
-Date night confidence starts with breath — xylitol fresh keeps you close #toothpaste #dentalcare #oralcare | 约会自信从口气开始——木糖醇清新让你靠得近 #牙膏 #口腔护理
-Bleeding gums scare you? Switch to a gentler niacinamide formula #toothpaste #dentalcare #oralcare | 牙龈出血让你怕？换更温和的烟酰胺配方 #牙膏 #口腔护理
-All-day fresh from one brush — xylitol and silica team up #toothpaste #dentalcare #oralcare | 刷一次管一天清爽——木糖醇和硅联手 #牙膏 #口腔护理
-Tired of toothpaste that stings? Xylitol sweet-fresh is the gentle switch #toothpaste #dentalcare #oralcare | 受够辣嘴牙膏？木糖醇甜清新是温和切换 #牙膏 #口腔护理
-Once you switch to silica toothpaste, you'll never go back to harsh scrubbing #toothpaste #dentalcare #oralcare | 一旦换成水合二氧化硅牙膏，就再也回不去暴力刷 #牙膏 #口腔护理
+Milk sugar, silica and niacinamide — all three are named #toothpaste #ingredients #label | 木糖醇、二氧化硅、烟酰胺——三个都写明 #牙膏 #成分 #成分表
+An ingredient list you can actually pronounce #toothpaste #label #ingredients | 一份你能读出来的成分表 #牙膏 #成分表
+Hydrated silica is listed as the polishing agent #toothpaste #hydratedsilica #ingredients | 水合二氧化硅作为摩擦剂列在成分里 #牙膏 #水合二氧化硅 #成分
+Xylitol sits near the top of the ingredient list #toothpaste #xylitol #label | 木糖醇在成分表靠前的位置 #牙膏 #木糖醇 #成分表
+Niacinamide is not a mystery on this tube #toothpaste #niacinamide #ingredients | 烟酰胺在这支牙膏上不是秘密 #牙膏 #烟酰胺 #成分
+A toothpaste tube that lies flat uses every last bit #toothpaste #design #value | 能平躺的牙膏能用到最后一点 #牙膏 #设计 #耐用
+Travel size toothpaste clears security without a fuss #toothpaste #travel #packing | 旅行装牙膏过安检不麻烦 #牙膏 #出差
+After lunch, a quick brush beats a mint #toothpaste #office #routine | 午饭后刷个牙胜过含薄荷糖 #牙膏 #日常护理
+Brushing before bed is easier when the tube is right there #toothpaste #night #homebath | 牙膏就在手边，睡前刷牙更容易 #牙膏 #居家
+A flip-top cap stays clean on the sink #toothpaste #design #homebath | 翻盖设计在洗手台上更干净 #牙膏 #设计
+Three ingredients you can look up in seconds #toothpaste #ingredients #label | 三个成分几秒就能查到 #牙膏 #成分表
+Kids recognize the taste, adults recognize the label #toothpaste #family #ingredients | 孩子认味道，大人认成分表 #牙膏 #家庭
+A toothpaste with a clear formula is easy to re-order #toothpaste #label #value | 配方清楚的牙膏容易回购 #牙膏 #成分表
+Coffee first, brushing second — or the other way around #toothpaste #morning #routine | 先咖啡还是先刷牙，这是个问题 #牙膏 #早晨
+A pea-sized amount is enough for one brush #toothpaste #howto #value | 一颗豌豆大小够刷一次 #牙膏 #用法 #耐用
+The tube does not leak in a gym bag #toothpaste #gym #packing | 牙膏管在健身包里不会漏 #牙膏 #随身
+Silica, xylitol, niacinamide — read it once and know it #toothpaste #ingredients #label | 二氧化硅、木糖醇、烟酰胺——看一遍就记住 #牙膏 #成分表
+Keep one tube at home and one at the office #toothpaste #routine #value | 家里放一支，办公室放一支 #牙膏 #日常护理
 
 ### 🧼 控油清洁泥膜 Cleansing Mud Mask（Matern'ella · 曼尼古根黏土 + 高岭土）
 
-Midday shine betrays you in every mirror — clay stops it #OilControl #ClayMask #MudMask | 中午油光在每个镜子出卖你——泥膜止住 #控油泥膜 #清洁泥膜
-Clogged pores make foundation cake — clay clears first #OilControl #ClayMask #MudMask | 毛孔堵让粉卡粉——泥膜先清 #控油泥膜 #清洁泥膜
-Your T-zone owns the oil — clay takes it back #OilControl #ClayMask #MudMask | T区霸占油——泥膜抢回来 #控油泥膜 #清洁泥膜
-Sensitive skin blooms red from scrubs — clay is kind #OilControl #ClayMask #MudMask | 敏感肌被磨砂磨红——泥膜温柔 #控油泥膜 #清洁泥膜
-The week's film sits on your face — clay lifts it #OilControl #ClayMask #MudMask | 一周的膜糊脸上——泥膜揭起 #控油泥膜 #清洁泥膜
-More blotting, more oil — clay breaks the cycle #OilControl #ClayMask #MudMask | 越吸越油——泥膜破循环 #控油泥膜 #清洁泥膜
-Pores look open and tired — clay refines them #OilControl #ClayMask #MudMask | 毛孔显敞开疲惫——泥膜细化 #控油泥膜 #清洁泥膜
-Greasy commute face — clay resets the canvas #OilControl #ClayMask #MudMask | 油腻通勤脸——泥膜重置画布 #控油泥膜 #清洁泥膜
-Harsh masks leave you tight and angry — clay comforts #OilControl #ClayMask #MudMask | 暴力泥膜留紧绷恼火——泥膜安抚 #控油泥膜 #清洁泥膜
-Blackheads on the nose never leave — clay draws them #OilControl #ClayMask #MudMask | 鼻黑头不走——泥膜带出 #控油泥膜 #清洁泥膜
-Makeup slides off oily skin — clay gives it grip #OilControl #ClayMask #MudMask | 妆从油皮滑掉——泥膜给抓力 #控油泥膜 #清洁泥膜
-The oil wins by noon — clay delays the loss #OilControl #ClayMask #MudMask | 油中午就赢——泥膜拖住败局 #控油泥膜 #清洁泥膜
-City dust dulls your tone — clay clears it #OilControl #ClayMask #MudMask | 城市尘暗了肤色——泥膜清 #控油泥膜 #清洁泥膜
-A shiny forehead steals confidence — clay mats it #OilControl #ClayMask #MudMask | 亮额头偷走自信——泥膜压哑 #控油泥膜 #清洁泥膜
-Sensitive plus oily needs care — clay delivers #OilControl #ClayMask #MudMask | 敏加油要呵护——泥膜给到 #控油泥膜 #清洁泥膜
-You rinse and the glow fades fast — clay keeps it #OilControl #ClayMask #MudMask | 一洗光就退——泥膜留住 #控油泥膜 #清洁泥膜
-Monday pores look stuffed — a mask empties them #OilControl #ClayMask #MudMask | 周一毛孔像塞满——泥膜清空 #控油泥膜 #清洁泥膜
-Tired skin by Friday — clay brings it back #OilControl #ClayMask #MudMask | 周五疲脸——泥膜拉回 #控油泥膜 #清洁泥膜
-Once you switch to a clay mask, you'll never go back to an oily afternoon #OilControl #ClayMask #MudMask | 一旦换成黏土泥膜，就再也回不去油光下午 #控油泥膜 #清洁泥膜
+Malaguay clay and kaolin are both on the ingredient list #mudmask #clay #label | 曼尼古根黏土和高岭土都在成分表上 #泥膜 #黏土 #成分表
+A clay mask is a 15-minute commitment #mudmask #routine #spa | 泥膜是15分钟的承诺 #泥膜 #护肤日常
+Kaolin clay is the one you have probably seen before #mudmask #kaolin #ingredients | 高岭土是你大概见过的那种黏土 #泥膜 #高岭土 #成分
+Apply clay in an even layer or the dry time goes weird #mudmask #howto #texture | 黏土涂得不匀，干燥时间就奇怪 #泥膜 #用法 #质地
+Malaguay clay gives the mask its gray color #mudmask #clay #texture | 曼尼古根黏土让泥膜呈灰色 #泥膜 #黏土 #质地
+A mud mask jar lives on the shelf, not in the shower #mudmask #storage #homebath | 泥膜罐放在架子上，别放淋浴间 #泥膜 #收纳
+Two clays, one jar, no mystery blend #mudmask #ingredients #label | 两种黏土一罐，没有神秘混合 #泥膜 #成分表
+Clay masks need warm water to rinse off #mudmask #howto #routine | 泥膜要用温水冲 #泥膜 #用法
+A thin layer dries faster and rinses easier #mudmask #howto #value | 薄层干得快也好冲 #泥膜 #用法 #耐用
+Sunday night is clay mask night for a reason #mudmask #routine #weekend | 周日晚上敷泥膜是有道理的 #泥膜 #护肤日常
+Matern'ella printed on the jar, clays listed inside #mudmask #brand #ingredients | 罐子上印着Matern'ella，里面列着黏土 #泥膜 #品牌 #成分
+A clay mask does not fit a rushed morning #mudmask #routine #time | 泥膜塞不进匆忙的早晨 #泥膜 #护肤日常
+Keep the clay off the eyebrows #mudmask #howto #tips | 泥膜别沾到眉毛 #泥膜 #用法
+One jar lasts a month with weekly use #mudmask #value #routine | 一罐用一周一次能撑一个月 #泥膜 #耐用
+Clay mask and a face towel make a proper routine #mudmask #facetowel #routine | 泥膜配洗脸巾才算完整流程 #泥膜 #护肤日常
+A mask brush beats fingers for an even layer #mudmask #tool #howto | 刷子比手指更容易涂匀 #泥膜 #工具
+Two named clays are easier to trust than a long chemical list #mudmask #ingredients #label | 两种写明的黏土比长串化学成分更容易信任 #泥膜 #成分表
+Clay dries tight — plan a quiet 15 minutes #mudmask #texture #routine | 黏土干时会紧——安排安静的15分钟 #泥膜 #质地
 
+### 👶 纯水婴儿湿巾 Baby Water Wipes（纯化水配方 · 无香精无酒精无荧光剂 · 加厚）
 
-### 👶 纯水婴儿湿巾 Baby Water Wipes（Matern'ella · 纯化水配方 · 无香精无酒精无荧光剂 · 加厚）
+Purified water, no fragrance, no alcohol — read the pack #babywipes #purifiedwater #label | 纯化水、无香精、无酒精——看包装 #婴儿湿巾 #纯化水 #成分表
+Fluorescent agent free is printed on the pack #babywipes #label #ingredients | 无荧光剂直接印在包装上 #婴儿湿巾 #成分表
+A thick wipe does not fall apart mid-change #babywipes #thick #baby | 加厚湿巾不会在换尿布中途烂掉 #婴儿湿巾 #加厚
+Baby skin does not need a scented wipe #babywipes #fragrancefree #baby | 宝宝皮肤不需要有香味的湿巾 #婴儿湿巾 #无香精
+Water wipes are what you want when everything goes in the mouth #babywipes #purifiedwater #baby | 宝宝什么都往嘴里放时，纯水湿巾才对 #婴儿湿巾 #纯化水
+Thicker sheets mean fewer wipes per mess #babywipes #thick #value | 加厚意味着一次少用几张 #婴儿湿巾 #加厚 #耐用
+No alcohol means one less ingredient to check #babywipes #alcoholfree #label | 无酒精意味着少核对一种成分 #婴儿湿巾 #无酒精
+A diaper bag needs wipes within reach #babywipes #diaperbag #onthego | 妈咪包里湿巾要伸手就能拿到 #婴儿湿巾 #出行
+Unscented wipes do not overpower baby lotion #babywipes #fragrancefree #baby | 无香湿巾不会盖过润肤露的味道 #婴儿湿巾 #无香精
+Thick wipes work for sticky fingers and messy faces #babywipes #thick #baby | 加厚湿巾擦黏手和花脸都行 #婴儿湿巾 #加厚
+Purified water is the whole point of this formula #babywipes #purifiedwater #ingredients | 纯化水就是这个配方的核心 #婴儿湿巾 #纯化水 #成分
+Night feeds need wipes you can open in the dark #babywipes #night #parenting | 夜奶时湿巾要能在黑暗中打开 #婴儿湿巾 #育儿
+A thick sheet does not tear when baby squirms #babywipes #thick #baby | 宝宝乱动时加厚湿巾不容易破 #婴儿湿巾 #加厚
+No fluorescent agent, printed where you can see it #babywipes #label #ingredients | 无荧光剂，印在你看得见的地方 #婴儿湿巾 #成分表
+One wipe for the face, a fresh one for the hands #babywipes #baby #routine | 脸用一张，手换新的 #婴儿湿巾 #日常
+Water wipes leave no perfume smell on a baby #babywipes #fragrancefree #baby | 纯水湿巾不会让宝宝身上留香味 #婴儿湿巾 #无香精
+A travel pack lives in the stroller, a big one at home #babywipes #stroller #packing | 旅行装放推车，大包放家里 #婴儿湿巾 #出行
+Read the label once and you know what is in it #babywipes #ingredients #label | 看一次成分表就知道里面有什么 #婴儿湿巾 #成分表
 
-A blowout at the worst possible moment — thin wipes make it worse #babywipes #diaperchange #momlife | 最不该的时候来一次大爆发，薄湿巾只会更糟 #婴儿湿巾 #换尿布 #加厚
-Cleaning a mess that keeps moving calls for one wipe, not five #babywipes #diaperchange #newborn | 擦一个一直在动的东西，要的是一张不是五张 #婴儿湿巾 #换尿布 #新生儿
-A 3am change, half asleep, no patience left for a wipe that tears #babywipes #diaperchange #newborn | 凌晨三点半梦半醒，没耐心对付会破的湿巾 #婴儿湿巾 #夜奶 #加厚不易破
-A dozen diaper changes a day means a dozen chances to get it wrong #babywipes #diaperchange #newborn | 一天换十几片尿布，就是十几回出错的机会 #婴儿湿巾 #换尿布 #新手爸妈
-Getting through the whole cleanup with one hand still free is the real win #babywipes #diaperchange #babycare | 全程擦完还剩一只手，这才是真本事 #婴儿湿巾 #加厚 #带娃日常
-Thin wipes give up halfway and leave half the job behind #babywipes #diaperchange #momlife | 薄湿巾半途报废，活儿还剩一半 #婴儿湿巾 #加厚不易破 #母婴
-The snack somehow dissolves into hands, chin and shirt #babywipes #babycare #toddler | 零食化在手上下巴上衣服上 #婴儿湿巾 #清洁 #辅食
-Mouth and hands turn sticky right before leaving the house #babywipes #babycare #toddler | 出门前手和嘴必定黏一次 #婴儿湿巾 #手口清洁 #带娃出门
-Starting solids means wiping the same face six times a day #babywipes #toddler #babycare | 加了辅食以后同一张脸一天擦六遍 #婴儿湿巾 #辅食 #手口湿巾
-Washed hands are forgotten the second the floor looks interesting #babywipes #babycare #momlife | 刚洗完的手一看到地板就白洗了 #婴儿湿巾 #手部清洁 #带娃日常
-Sticky palms reaching for everything in reach — the trail says it all #babywipes #babycare #toddler | 黏手到处摸，看痕迹就知道去过哪 #婴儿湿巾 #清洁 #母婴
-No running water at the playground gate — the wipe is the sink #babywipes #babycare #momlife | 游乐场门口没水，湿巾就是水龙头 #婴儿湿巾 #出门必备 #手口湿巾
-The package says gentle yet smells like a hotel lobby #babywipes #fragrancefree #babycare | 包装写温和，闻着像酒店大堂 #婴儿湿巾 #无香精 #成分党
-A baby wipe should smell like nothing at all #babywipes #fragrancefree #newborn | 婴儿湿巾就该什么味都没有 #婴儿湿巾 #无香精 #纯水
-Alcohol next to broken skin is the part nobody warns you about #babywipes #alcoholfree #babycare | 酒精碰到破皮那一下，没人提前讲过 #婴儿湿巾 #无酒精 #敏感肌
-Fluorescent brighteners in something used hourly — what for #babywipes #babycare #sensitiveskin | 一天用很多次的东西里放荧光增白剂，图什么 #婴儿湿巾 #无荧光剂 #成分党
-Unscented, no alcohol, purified water — read the back again #babywipes #babycare #newborn | 无香精、无酒精、纯化水，再看一遍背面 #婴儿湿巾 #纯水配方 #看成分
-The wipe touching them most days of the year should be boringly simple #babywipes #newborn #sensitiveskin | 一年里擦得最多的东西，越没花样越放心 #婴儿湿巾 #纯水 #新手爸妈
-Once you switch to pure water baby wipes, you'll never go back to scented ones #babywipes #babycare #fragrancefree | 一旦换成纯水婴儿湿巾，就再也回不去香味款 #婴儿湿巾 #无香精
+### 🧴 宠物沐浴露 Pet Shampoo（500ml · 随盒送刷子）
 
-### 🧴 宠物沐浴露 Pet Shampoo（500ml · 随盒送刷子 · 洗后蓬松）
-
-Bath day checklist: towel, brush, one 500ml bottle — done #petshampoo #bathday #dogsupplies | 洗澡日清单：毛巾、刷子、一瓶 500ml，齐了 #宠物沐浴露 #洗澡日 #大容量
-Thick lather means less rubbing on a dog who hates rubbing #petshampoo #lather #dogbath | 泡沫够厚，就不用在讨厌被搓的狗身上反复搓 #宠物沐浴露 #起泡 #狗狗洗澡
-The brush gets under the collar line where dirt hides #petshampoo #dogbrush #dirtydog | 项圈那一圈最藏脏，刷子能伸进去 #宠物沐浴露 #送刷子 #脏狗
-Volume at the roots is what gets noticed at the park #petshampoo #fluffycoat #dogwalk | 公园里被注意到的，是发根的蓬松度 #宠物沐浴露 #蓬松毛发 #遛狗
-One wash and the coat dries lighter than it went in #petshampoo #fluffycoat #doggrooming | 洗一次，吹干后毛比进浴缸前还轻 #宠物沐浴露 #蓬松毛发 #洗护
-Big dog, small bottle, constant repurchase — flip the math #petshampoo #bigdog #bigbottle | 大狗配小瓶就是不停补货，把这笔账倒过来算 #宠物沐浴露 #大型犬 #大容量
-Brush first, shampoo second — the order that saves ten minutes #petshampoo #dogbrush #pethacks | 先刷后洗，这个顺序能省十分钟 #宠物沐浴露 #送刷子 #养狗技巧
-Suds that rinse fast keep the bathroom from flooding #petshampoo #easyrinse #homebath | 泡沫冲得快，浴室不至于变成水塘 #宠物沐浴露 #好冲洗 #在家洗澡
-The free brush usually outlives the bottle — fair trade #petshampoo #dogbrush #value | 送的刷子往往比瓶子还耐用，这买卖值 #宠物沐浴露 #送刷子 #耐用
-Loft that survives a full afternoon of rolling on the rug #petshampoo #fluffycoat #doglife | 在地毯上滚一下午，蓬松还在 #宠物沐浴露 #蓬松毛发 #养狗日常
-Shampoo sliding down the drain before it reaches the fur #petshampoo #lather #dogbath | 浴液还没到毛上就顺着水流走了 #宠物沐浴露 #起泡 #狗狗洗澡
-With 500ml in the cabinet, the spare is already handled #petshampoo #bigbottle #stockup | 柜里有 500ml，备用这事儿已经解决了 #宠物沐浴露 #大容量 #囤货
-Blow-drying a flat coat just moves the flatness around #petshampoo #fluffycoat #doggrooming | 塌毛再怎么吹，也只是把塌换个方向 #宠物沐浴露 #蓬松毛发 #洗护
-Bath night with a brush in hand goes quieter than expected #petshampoo #dogbrush #bathday | 手里有把刷子，洗澡夜比想象中安静 #宠物沐浴露 #送刷子 #洗澡日
-One pump for a back, two for a golden retriever #petshampoo #bigdog #lather | 按一下洗背，按两下洗一只金毛 #宠物沐浴露 #大型犬 #起泡
-Dirt at the paw line needs the brush, not another squeeze #petshampoo #dogbrush #dirtydog | 爪子那一圈要刷子，不是再挤一次 #宠物沐浴露 #送刷子 #脏狗
-Refill day used to be monthly — now it is twice a year #petshampoo #bigbottle #dogsupplies | 以前每月补货，现在一年想两次 #宠物沐浴露 #大容量 #囤货
-Fluffy out of the tub, fluffy out of the dryer — that is the review #petshampoo #fluffycoat #dogbath | 出浴缸是蓬的，吹干还是蓬的，这就是评价 #宠物沐浴露 #蓬松毛发 #狗狗洗澡
-Once you switch to pet shampoo with the brush, you'll never go back to soap and scrambling #petshampoo #dogbrush #bathday | 一旦换成带刷子的宠物沐浴露，就再也回不去香皂加手忙脚乱 #宠物沐浴露 #送刷子
+500ml on the bottle — no guessing how much you get #petshampoo #500ml #label | 瓶子上写着500ml——不用猜有多少 #宠物沐浴露 #500ml #规格
+A grooming brush ships in the same box #petshampoo #brush #included | 梳毛刷和沐浴露同盒发货 #宠物沐浴露 #送刷子
+Brush first, shampoo second — the box gives you both #petshampoo #brush #howto | 先梳后洗——盒子里两样都给你 #宠物沐浴露 #套装
+A 500ml bottle means fewer mid-bath surprises #petshampoo #500ml #value | 500ml一瓶，洗澡中途不易见底 #宠物沐浴露 #规格
+Dogs shake water everywhere — the brush helps before the rinse #petshampoo #brush #bath | 狗甩水到处都是——冲水前先用刷子 #宠物沐浴露 #刷子
+Long coats need a brush before the bottle comes out #petshampoo #brush #grooming | 长毛要先梳再拿瓶子 #宠物沐浴露 #梳毛
+The brush in the box is a real brush, not a sample #petshampoo #brush #value | 盒里的刷子是真刷子，不是样品 #宠物沐浴露 #送刷子
+One bottle handles several baths #petshampoo #500ml #value | 一瓶能洗好几次 #宠物沐浴露 #规格
+Cats and dogs share the same bottle #petshampoo #cats #dogs | 猫和狗共用一瓶 #宠物沐浴露 #猫狗通用
+A brush by the tub makes bath day faster #petshampoo #brush #bath | 浴缸旁放把刷子，洗澡更快 #宠物沐浴露 #刷子
+Wet dogs and clean floors do not go together #petshampoo #bath #homebath | 湿狗和干净地板不搭 #宠物沐浴露 #洗澡
+Pre-bath brushing pulls out loose hair first #petshampoo #brush #grooming | 洗澡前梳毛先梳掉浮毛 #宠物沐浴露 #梳毛
+A 500ml bottle sits neatly on the shelf #petshampoo #500ml #storage | 500ml瓶子放架子上很整齐 #宠物沐浴露 #收纳
+The brush reaches the coat before the water does #petshampoo #brush #howto | 刷子在水之前先接触毛发 #宠物沐浴露 #刷子
+Small dogs need less shampoo, big dogs need the full bottle #petshampoo #500ml #dogs | 小狗用得少，大狗用整瓶 #宠物沐浴露 #规格
+A brush and a bottle in one box means one delivery #petshampoo #brush #value | 一盒里有刷子和瓶子，一次送达 #宠物沐浴露 #套装
+Bath day with a brush nearby is less of a chase #petshampoo #brush #bath | 刷子在手边，洗澡不至于追着跑 #宠物沐浴露 #洗澡
+Keep the brush for everyday grooming, not just baths #petshampoo #brush #grooming | 刷子平时也能用，不只洗澡 #宠物沐浴露 #梳毛
 
 ### 🐾 宠物洁足泡沫 Paw Cleansing Foam（免冲洗泡沫+硅胶刷头）
 
@@ -178,22 +170,21 @@ Buy in a pack — no monthly reorder #pawfoam #bundle #dogsupplies | 整盒囤�
 
 ### 🪥 宠物清洁指套 Pet Finger Sleeves（牙齿/耳廓/眼角等小部位）
 
-Fingers know how much pressure is too much #petfinger #dogteeth #howto | 手指知道多大力算重 #宠物清洁指套 #狗牙 #用法
-A sleeve turns any hand into a cleaning tool #petfinger #pethacks #petcleaning | 套上指套，任何一只手都能变清洁工具 #宠物清洁指套 #养狗技巧 #宠物清洁
-Small mouth, small teeth — the glove never fit anyway #petfinger #smalldog #smallspots | 嘴小牙也小，手套本来就进不去 #宠物清洁指套 #小型犬 #小部位
-Wiping the gum line is a fingertip job #petfinger #dogteeth #dailyclean | 擦牙龈线就是指尖的活 #宠物清洁指套 #狗牙 #日常清洁
-Ears on floppy breeds stay damp without a wipe #petfinger #earcare #dogclean | 垂耳犬的耳朵不擦就一直是潮的 #宠物清洁指套 #耳部清洁 #狗狗清洁
-One sleeve, four paws, no water bowl needed #petfinger #pawcare #quickclean | 一片指套擦四只爪，不用水盆 #宠物清洁指套 #爪部清洁 #快速清洁
-The dog stays on the couch while this happens #petfinger #easydog #homebath | 全程狗可以一直趴沙发上 #宠物清洁指套 #轻松搞定 #居家清洁
-Kitten teeth and tiny ears need the same small tool #petfinger #catcare #kitten | 小猫的牙和小耳朵，要的是同一种小工具 #宠物清洁指套 #猫咪护理 #幼猫
-Nothing to charge, nothing to assemble #petfinger #readytouse #pethacks | 不用充电不用组装 #宠物清洁指套 #开盖即用 #养狗技巧
-Chin stains on a white dog show up the same day #petfinger #dogclean #flatface | 白狗下巴的印子当天就显出来 #宠物清洁指套 #狗狗清洁 #扁脸犬
-A finger sleeve fits inside the ear flap, a brush does not #petfinger #earcare #howto | 指套能伸进耳廓里，刷子不行 #宠物清洁指套 #耳部清洁 #用法
-Ten seconds a day beats one hard session a month #petfinger #routine #dailyclean | 每天十秒，胜过一个月猛搞一次 #宠物清洁指套 #日常习惯 #日常清洁
-Travel days mean fewer tools — sleeves win on size #petfinger #traveldog #portable | 出门要少带东西，指套赢在体积小 #宠物清洁指套 #带狗出门 #便携
-Back teeth on the upper jaw are the ones always skipped #petfinger #backteeth #dogteeth | 上颌后槽牙是最常被跳过的 #宠物清洁指套 #后槽牙 #狗牙
-Wiping between toes before bed keeps the sheets cleaner #petfinger #pawcare #cleanhome | 睡前擦擦趾缝，床单能干净点 #宠物清洁指套 #爪部清洁 #居家清洁
-No spray, no foam, no fighting over a toothbrush #petfinger #nobrush #dogteeth | 不用喷雾不用泡沫，也不用为牙刷打架 #宠物清洁指套 #不用牙刷 #狗牙
-A fresh sleeve for each spot — no moving dirt around #petfinger #disposable #pethacks | 一个部位换一片，不把脏带来带去 #宠物清洁指套 #一次性 #养狗技巧
-Small tools for small places, that is the whole idea #petfinger #smallspots #petcleaning | 小地方用小工具，就这么简单 #宠物清洁指套 #小部位 #宠物清洁
-Once you switch to pet finger sleeves, you'll never go back to missing the small spots #petfinger #smallspots #petcleaning | 一旦换成宠物清洁指套，就再也回不去漏掉小地方 #宠物清洁指套 #小部位
+A finger sleeve fits where a toothbrush cannot #fingersleeves #dental #smallspots | 指套能进牙刷进不去的地方 #宠物清洁指套 #口腔 #小部位
+Teeth, ears and eyes — the three spots that need a light touch #fingersleeves #petcare #details | 牙齿、耳朵、眼睛——三个要轻触的部位 #宠物清洁指套 #细节
+A small dog's mouth is too tight for a human toothbrush #fingersleeves #smalldogs #dental | 小狗的嘴塞不下人的牙刷 #宠物清洁指套 #小型犬 #口腔
+Dogs sniff a finger sleeve before they reject it #fingersleeves #dogs #routine | 狗会先闻指套，再决定要不要躲 #宠物清洁指套 #宠物护理
+Folded ears trap dirt where a finger can reach #fingersleeves #ears #dogs | 折耳把脏东西藏在手指够得到的地方 #宠物清洁指套 #耳廓
+Eye corners need a smaller surface than a whole wipe #fingersleeves #eyes #petcare | 眼角需要的接触面比整张湿巾小 #宠物清洁指套 #眼角
+A sleeve goes on one finger and that is the tool #fingersleeves #howto #tool | 指套套一根手指就是工具 #宠物清洁指套 #用法
+Quick touch-ups between full grooming sessions #fingersleeves #routine #quickclean | 两次完整护理之间快速补一下 #宠物清洁指套 #日常
+Pads and the spaces between them need a finger, not a brush #fingersleeves #paws #details | 脚垫和缝要用手指，不是刷子 #宠物清洁指套 #细节
+A cat allows a fingertip but not a brush near the face #fingersleeves #cats #petcare | 猫允许指尖靠近脸，但不允许刷子 #宠物清洁指套 #猫咪
+Small jobs need a small tool — that is the design #fingersleeves #design #tool | 小活配小工具——这就是设计 #宠物清洁指套 #工具
+A sleeve gives more control than a big wet wipe #fingersleeves #control #howto | 指套比大湿巾更好控制 #宠物清洁指套 #用法
+Dental care starts with a tool the dog accepts #fingersleeves #dental #dogs | 口腔护理从狗接受的工具开始 #宠物清洁指套 #口腔
+Ears need checking after every walk in the woods #fingersleeves #ears #dogwalk | 树林遛狗回来要检查耳朵 #宠物清洁指套 #耳廓
+One sleeve in the grooming kit covers the small spots #fingersleeves #grooming #tool | 工具包放一个指套处理小部位 #宠物清洁指套 #工具
+A quick pass beats a whole wash on a busy day #fingersleeves #quickclean #routine | 忙的时候快速擦一遍胜过全身洗 #宠物清洁指套 #日常
+Toy breeds and tiny faces need proportionate tools #fingersleeves #smalldogs #design | 玩具犬和小脸需要相称的工具 #宠物清洁指套 #小型犬
+One tool for teeth, ear folds and eye corners #fingersleeves #multipurpose #petcare | 一个工具搞定牙齿、耳褶和眼角 #宠物清洁指套 #多用途
