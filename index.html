@@ -10714,10 +10714,13 @@ switchTab = function(tab) {
   updateWorldClock();
   setInterval(updateWorldClock, 1000);
 
-  // TikTok 文案跨批次自动切换：每 5 分钟检查一次日期批次
+  // TikTok 文案：页面一打开就在后台静默加载当天批次（不必等用户点Tab）
+  var _st = document.getElementById('tiktokStatus');
+  if (_st) _st.textContent = '🔄 正在自动加载当天文案…';
+  autoLoadTiktokTitles(false);
+
+  // 跨批次自动切换：每 5 分钟检查一次，后台也照常更新（不依赖用户是否停在文案Tab）
   setInterval(function() {
-    var tab = document.getElementById('tab-tiktok');
-    if (!tab || !tab.classList.contains('active')) return; // 用户不在文案Tab时不打扰
     var b = currentTiktokBatch();
     if (_tiktokLoadedBatch && b !== _tiktokLoadedBatch) {
       autoLoadTiktokTitles(true);
