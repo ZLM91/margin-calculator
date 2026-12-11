@@ -1586,8 +1586,8 @@ button:hover { background: #F0EDE6; }
       <span style="font-size:11px;color:#888;">一个 SKU 填三地销量 / 船期 / 在途 → 实时预览三地补货日，一键展开进计划表</span>
     </div>
     <div style="margin-bottom:8px;">
-      <label style="font-size:12px;">SKU / 品名 <input id="rqName" placeholder="如 益生菌湿厕纸" style="width:260px;display:inline-block;" oninput="restockQuickRender()"></label>
-      <label style="font-size:12px;margin-left:12px;">安全天数 <input id="rqSafety" type="number" min="0" value="0" style="width:56px;display:inline-block;" oninput="restockQuickRender()"></label>
+      <label style="font-size:12px;">SKU / 品名 <input id="rqName" placeholder="如 益生菌湿厕纸" style="width:260px;display:inline-block;" oninput="restockSave(); restockQuickPreview()"></label>
+      <label style="font-size:12px;margin-left:12px;">安全天数 <input id="rqSafety" type="number" min="0" value="0" style="width:56px;display:inline-block;" oninput="restockSave(); restockQuickPreview()"></label>
     </div>
     <table style="width:100%;border-collapse:collapse;font-size:12px;">
       <thead><tr style="background:#F5F7FA;color:#606060;">
@@ -10941,17 +10941,18 @@ function restockQuickRender() {
 function restockQuickCell(el) {
   var i = +el.dataset.qri, k = el.dataset.qk;
   if (rqRows[i]) rqRows[i][k] = el.value;
+  restockSave();
   restockQuickPreview();
 }
 function restockQuickClearRow(i) {
   rqRows[i] = { region:rqRows[i].region, sales30:'', lead:'', onhand:'', transit:'', transitDate:'' };
-  restockQuickRender();
+  restockSave(); restockQuickRender();
 }
 function restockQuickReset() {
   rqRows = rqNewDefault();
   document.getElementById('rqName').value = '';
   document.getElementById('rqSafety').value = 0;
-  restockQuickRender();
+  restockSave(); restockQuickRender();
 }
 function restockQuickPreview() {
   var box = document.getElementById('rqPreview');
@@ -11019,6 +11020,11 @@ function restockInit() {
         if (saved && saved.free && saved.free[low] != null) document.getElementById('restockFree' + k).value = saved.free[low];
         if (saved && saved.cycles && saved.cycles[low] != null) document.getElementById('restockCyc' + k).value = saved.cycles[low];
       });
+      if (saved && saved.quick) {
+        if (Array.isArray(saved.quick.rows) && saved.quick.rows.length === 3) rqRows = saved.quick.rows;
+        if (saved.quick.name != null) document.getElementById('rqName').value = saved.quick.name;
+        if (saved.quick.safety != null) document.getElementById('rqSafety').value = saved.quick.safety;
+      }
     }
   } catch (e) {}
   if (!document.getElementById('restockToday').value) document.getElementById('restockToday').value = restockTodayStr();
@@ -11045,7 +11051,12 @@ function restockSave() {
       today: document.getElementById('restockToday').value,
       leads: restockLeads(),
       free: restockFree(),
-      cycles: restockCycles()
+      cycles: restockCycles(),
+      quick: {
+        rows: rqRows,
+        name: document.getElementById('rqName').value,
+        safety: document.getElementById('rqSafety').value
+      }
     }));
     document.getElementById('restockSaveStatus').textContent = '💾 已自动保存';
   } catch (e) {
