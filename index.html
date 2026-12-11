@@ -1537,6 +1537,10 @@ button:hover { background: #F0EDE6; }
   <div class="restock-toolbar">
     <label>今天 <input type="date" id="restockToday" onchange="restockRecalc()"></label>
     <label>安全天数 <input type="number" id="restockSafety" value="0" min="0" max="60" onchange="restockRecalc()"></label>
+    <span style="width:1px;height:22px;background:#D5DAE5;"></span>
+    <label>🇺🇸 美国交期 <input type="number" id="restockLeadUS" value="67" min="0" placeholder="天数" onchange="restockRenderInputs(); restockRecalc()"></label>
+    <label>🇬🇧 英国交期 <input type="number" id="restockLeadUK" value="" min="0" placeholder="请填写" onchange="restockRenderInputs(); restockRecalc()"></label>
+    <label>🇪🇺 欧洲交期 <input type="number" id="restockLeadEU" value="" min="0" placeholder="请填写" onchange="restockRenderInputs(); restockRecalc()"></label>
     <button class="primary" onclick="restockAddRow()">+ 添加 SKU</button>
     <button onclick="restockLoadExample()">载入示例</button>
     <button onclick="restockExportCsv()">📥 导出 CSV</button>
@@ -1553,13 +1557,14 @@ button:hover { background: #F0EDE6; }
       库存耗尽日 = 在途到货日 + 在途 ÷ 日销量（无在途则等于现货售罄日）<br>
       最晚下单日 = 库存耗尽日 − 安全天数 − 交期 X<br>
       建议补货量 = 日销量 × (补货间隔 + 安全天数)，向上取整<br>
+      交期 X 留空时自动取该地区默认交期；英国 / 欧洲默认值请按你的实际周期填写<br>
       <span style="color:#A32D2D;">⚠️ 已经出现的断货窗口只能靠催货 / 拆批解决——新下单受交期限制，救不了当下。</span>
     </div>
   </details>
 
   <table class="restock-table" style="width:100%;border-collapse:collapse;font-size:12px;margin-bottom:16px;">
     <thead><tr style="background:#F5F7FA;">
-      <th style="width:18%;">SKU / 品名</th><th>30天销量</th><th>交期X(天)</th><th>现货(件)</th><th>在途(件)</th><th style="width:15%;">在途到货日</th><th>补货间隔(天)</th><th style="width:6%;">操作</th>
+      <th style="width:15%;">SKU / 品名</th><th>地区</th><th>30天销量</th><th>交期X(天)<br><span style="font-weight:400;color:#888;font-size:10px;">留空用地区交期</span></th><th>现货(件)</th><th>在途(件)</th><th style="width:13%;">在途到货日</th><th>补货间隔(天)</th><th style="width:6%;">操作</th>
     </tr></thead>
     <tbody id="restockInputBody"></tbody>
   </table>
@@ -10829,7 +10834,15 @@ function restockNum(v, def) { var n = parseFloat(v); return isFinite(n) ? n : (d
 function restockEsc(s) {
   return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
-function restockNewRow() { return { name:'', sales30:'', lead:67, onhand:'', transit:'', transitDate:'', interval:67 }; }
+function restockNewRow() { return { name:'', region:'us', sales30:'', lead:'', onhand:'', transit:'', transitDate:'', interval:67 }; }
+var RESTOCK_REGIONS = { us:'🇺🇸 美国', uk:'🇬🇧 英国', eu:'🇪🇺 欧洲' };
+function restockLeads() {
+  return {
+    us: restockNum(document.getElementById('restockLeadUS').value, 0),
+    uk: restockNum(document.getElementById('restockLeadUK').value, 0),
+    eu: restockNum(document.getElementById('restockLeadEU').value, 0)
+  };
+}
 
 function restockInit() {
   if (restockInited) { restockRecalc(); return; }
@@ -10841,18 +10854,25 @@ function restockInit() {
       if (saved && Array.isArray(saved.rows)) restockRows = saved.rows;
       if (saved && saved.safety != null) document.getElementById('restockSafety').value = saved.safety;
       if (saved && saved.today) document.getElementById('restockToday').value = saved.today;
+      if (saved && saved.leads) {
+        ['US','UK','EU'].forEach(function(k) {
+          if (saved.leads[k.toLowerCase()] != null) document.getElementById('restockLead' + k).value = saved.leads[k.toLowerCase()];
+        });
+      }
     }
   } catch (e) {}
   if (!document.getElementById('restockToday').value) document.getElementById('restockToday').value = restockTodayStr();
   if (!restockRows.length) restockRows = [restockNewRow()];
-  document.getElementById('restockInputBody').addEventListener('input', function(e) {
+  function onRowEdit(e) {
     var t = e.target;
     if (t.dataset.ri == null || t.dataset.rk == null) return;
     var i = +t.dataset.ri;
     if (restockRows[i]) restockRows[i][t.dataset.rk] = t.value;
     restockSave();
     restockRecalc();
-  });
+  }
+  document.getElementById('restockInputBody').addEventListener('input', onRowEdit);
+  document.getElementById('restockInputBody').addEventListener('change', onRowEdit);
   restockRenderInputs();
   restockRecalc();
 }
@@ -10861,7 +10881,8 @@ function restockSave() {
     localStorage.setItem(RESTOCK_KEY, JSON.stringify({
       rows: restockRows,
       safety: document.getElementById('restockSafety').value,
-      today: document.getElementById('restockToday').value
+      today: document.getElementById('restockToday').value,
+      leads: restockLeads()
     }));
     document.getElementById('restockSaveStatus').textContent = '💾 已自动保存';
   } catch (e) {
@@ -10870,11 +10891,18 @@ function restockSave() {
 }
 function restockRenderInputs() {
   var h = '';
+  var leads = restockLeads();
   restockRows.forEach(function(r, i) {
+    var region = r.region || 'us';
     h += '<tr>'
       + '<td><input data-ri="' + i + '" data-rk="name" value="' + restockEsc(r.name) + '" placeholder="如 益生菌湿厕纸"></td>'
+      + '<td><select data-ri="' + i + '" data-rk="region" style="width:100%;padding:4px;border:1px solid #D0D0D0;border-radius:5px;font-size:12px;">'
+      + '<option value="us"' + (region === 'us' ? ' selected' : '') + '>美国</option>'
+      + '<option value="uk"' + (region === 'uk' ? ' selected' : '') + '>英国</option>'
+      + '<option value="eu"' + (region === 'eu' ? ' selected' : '') + '>欧洲</option>'
+      + '</select></td>'
       + '<td><input data-ri="' + i + '" data-rk="sales30" type="number" min="0" step="1" value="' + restockEsc(r.sales30) + '" placeholder="700"></td>'
-      + '<td><input data-ri="' + i + '" data-rk="lead" type="number" min="0" step="1" value="' + restockEsc(r.lead) + '" placeholder="67"></td>'
+      + '<td><input data-ri="' + i + '" data-rk="lead" type="number" min="0" step="1" value="' + restockEsc(r.lead) + '" placeholder="默认' + (leads[region] || '?') + '"></td>'
       + '<td><input data-ri="' + i + '" data-rk="onhand" type="number" min="0" step="1" value="' + restockEsc(r.onhand) + '" placeholder="500"></td>'
       + '<td><input data-ri="' + i + '" data-rk="transit" type="number" min="0" step="1" value="' + restockEsc(r.transit) + '" placeholder="0"></td>'
       + '<td><input data-ri="' + i + '" data-rk="transitDate" type="date" value="' + restockEsc(r.transitDate) + '"></td>'
@@ -10899,19 +10927,30 @@ function restockClear() {
   restockRenderInputs(); restockSave(); restockRecalc();
 }
 function restockLoadExample() {
-  restockRows = [{ name:'益生菌湿厕纸（12/11案例）', sales30:700, lead:67, onhand:500, transit:1100, transitDate:'2027-01-31', interval:67 }];
+  restockRows = [
+    { name:'益生菌湿厕纸（12/11案例）', region:'us', sales30:700, lead:'', onhand:500, transit:1100, transitDate:'2027-01-31', interval:67 },
+    { name:'洗脸巾（英国示例，请填英国交期）', region:'uk', sales30:300, lead:'', onhand:200, transit:0, transitDate:'', interval:60 },
+    { name:'牙膏（欧洲示例，请填欧洲交期）', region:'eu', sales30:500, lead:'', onhand:400, transit:0, transitDate:'', interval:60 }
+  ];
   document.getElementById('restockToday').value = '2026-12-11';
   document.getElementById('restockSafety').value = 0;
   restockRenderInputs(); restockSave(); restockRecalc();
 }
-function restockCalc(row, today, safety) {
+function restockCalc(row, today, safety, leads) {
   var d30 = restockNum(row.sales30, 0);
   var daily = d30 / 30;
-  var lead = Math.max(0, restockNum(row.lead, 0));
+  var region = row.region || 'us';
+  var lead = restockNum(row.lead, 0);
+  var leadSource = '填写';
+  if (lead <= 0) {
+    lead = (leads || {})[region] || 0;
+    leadSource = '地区默认';
+  }
+  lead = Math.max(0, lead);
   var onhand = Math.max(0, restockNum(row.onhand, 0));
   var transit = Math.max(0, restockNum(row.transit, 0));
   var interval = Math.max(1, restockNum(row.interval, 0) || lead || 1);
-  if (daily <= 0) return null;
+  if (daily <= 0 || lead <= 0) return null;
 
   var onhandOut = restockAddDays(today, onhand / daily);
   var arrival = restockParseDate(row.transitDate);
@@ -10932,22 +10971,30 @@ function restockCalc(row, today, safety) {
   var daysToOrder = Math.round((orderBy.getTime() - today.getTime()) / 86400000);
   return { daily:daily, onhandOut:onhandOut, arrival:arrival, assumed:assumed, gapDays:gapDays,
     gapQty:gapQty, effectiveArrival:effectiveArrival, endDay:endDay, targetArrival:targetArrival,
-    orderBy:orderBy, qty:qty, daysToOrder:daysToOrder, onhand:onhand, interval:interval };
+    orderBy:orderBy, qty:qty, daysToOrder:daysToOrder, onhand:onhand, interval:interval,
+    region:region, lead:lead, leadSource:leadSource };
 }
 function restockRecalc() {
   if (!restockInited) return;
   var today = restockParseDate(document.getElementById('restockToday').value) || new Date();
   var safety = Math.max(0, restockNum(document.getElementById('restockSafety').value, 0));
-  var html = '';
-  var validCount = 0;
+  var leads = restockLeads();
+  var groups = { us:[], uk:[], eu:[] };
+  var summary = { us:{ count:0, qty:0, earliest:null }, uk:{ count:0, qty:0, earliest:null }, eu:{ count:0, qty:0, earliest:null } };
   restockRows.forEach(function(r, i) {
-    var c = restockCalc(r, today, safety);
+    var region = r.region || 'us';
+    var c = restockCalc(r, today, safety, leads);
     var label = restockEsc(r.name || ('SKU ' + (i+1)));
     if (!c) {
-      html += '<div class="restock-card"><div class="restock-card-head"><span class="name">' + label + '</span><span class="restock-badge badge-now">待填销量</span></div><div class="restock-detail">填写 30 天预计销量后自动计算</div></div>';
+      var reason = restockNum(r.sales30, 0) <= 0
+        ? '填写 30 天预计销量后自动计算'
+        : '交期未设置：请填该行交期，或在上方填写「' + (RESTOCK_REGIONS[region] || '该地区') + '交期」';
+      groups[region].push('<div class="restock-card"><div class="restock-card-head"><span class="name">' + label + '</span><span class="restock-badge badge-now">待填</span></div><div class="restock-detail">' + reason + '</div></div>');
       return;
     }
-    validCount++;
+    summary[region].count++;
+    summary[region].qty += c.qty;
+    if (!summary[region].earliest || c.orderBy < summary[region].earliest) summary[region].earliest = c.orderBy;
     var badge = c.daysToOrder <= 0 ? '🔴 需立即下单' : (c.gapDays > 0 ? '⚠️ 当前有断货缺口' : '✅ 衔接正常');
     var badgeCls = c.daysToOrder <= 0 ? 'badge-now' : (c.gapDays > 0 ? 'badge-warn' : 'badge-ok');
     var spanStart = today.getTime();
@@ -10968,12 +11015,12 @@ function restockRecalc() {
       + '</div>';
     var markPct = Math.min(100, Math.max(0, (c.orderBy.getTime() - spanStart) / 86400000 / totalDays * 100));
     var mark = '<div class="restock-mark"><i style="left:' + markPct.toFixed(2) + '%"></i><span style="left:' + markPct.toFixed(2) + '%">下单 ' + restockFmt(c.orderBy) + '</span></div>';
-    var detail = '日销 <b>' + c.daily.toFixed(1) + '</b> 件/天 · 现货售罄 <b>' + restockFmt(c.onhandOut) + '</b>';
+    var detail = '交期 <b>' + c.lead + '</b> 天' + (c.leadSource === '地区默认' ? '（地区默认）' : '') + ' · 日销 <b>' + c.daily.toFixed(1) + '</b> 件/天 · 现货售罄 <b>' + restockFmt(c.onhandOut) + '</b>';
     if (c.arrival) detail += ' · 在途到货 <b>' + restockFmt(c.arrival) + '</b>' + (c.assumed ? '（按交期估算）' : '');
     if (c.gapDays > 0) detail += ' · <span style="color:#A32D2D;">断货 ' + c.gapDays + ' 天 ≈ ' + c.gapQty + ' 件损失</span>';
     detail += ' · 库存耗尽 <b>' + restockFmt(c.endDay) + '</b>';
     if (safety > 0) detail += ' · 安全 ' + safety + ' 天';
-    html += '<div class="restock-card">'
+    groups[region].push('<div class="restock-card">'
       + '<div class="restock-card-head"><span class="name">' + label + '</span><span class="restock-badge ' + badgeCls + '">' + badge + '</span></div>'
       + '<div class="restock-kpis">'
       + '<div class="restock-kpi ' + (c.daysToOrder <= 0 ? 'warn' : '') + '"><div class="k-label">最晚下单日</div><div class="k-value">' + restockFull(c.orderBy) + '</div><div style="font-size:11px;color:#606060;">' + (c.daysToOrder > 0 ? '还有 ' + c.daysToOrder + ' 天' : '已过期 ' + (-c.daysToOrder) + ' 天') + '</div></div>'
@@ -10981,9 +11028,18 @@ function restockRecalc() {
       + '<div class="restock-kpi"><div class="k-label">库存耗尽日</div><div class="k-value">' + restockFmt(c.endDay) + '</div><div style="font-size:11px;color:#606060;">新货须在此前到</div></div>'
       + '</div>' + bar + mark
       + '<div class="restock-detail">' + detail + '</div>'
-      + '</div>';
+      + '</div>');
   });
-  if (!validCount) html = '<div style="color:#888;font-size:13px;padding:20px 0;">填写 30 天预计销量后会在这里显示补货计划。</div>';
+  var html = '';
+  ['us','uk','eu'].forEach(function(region) {
+    if (!groups[region].length) return;
+    var s = summary[region];
+    var info = RESTOCK_REGIONS[region] + ' · ' + groups[region].length + ' 个 SKU · 默认交期 ' + (leads[region] ? leads[region] + ' 天' : '未设置');
+    if (s.count) info += ' · 最早下单 <b>' + restockFull(s.earliest) + '</b> · 合计补货 <b>' + s.qty + ' 件</b>';
+    html += '<div style="background:#EAF0FB;border:1px solid #C9D8F0;border-radius:8px;padding:8px 12px;margin:18px 0 10px;font-size:13px;font-weight:500;color:#2B579A;">' + info + '</div>';
+    html += groups[region].join('');
+  });
+  if (!html) html = '<div style="color:#888;font-size:13px;padding:20px 0;">填写 30 天预计销量后会在这里显示补货计划。</div>';
   document.getElementById('restockResults').innerHTML = html;
 }
 function restockCsvCell(s) {
@@ -10993,11 +11049,12 @@ function restockCsvCell(s) {
 function restockExportCsv() {
   var today = restockParseDate(document.getElementById('restockToday').value) || new Date();
   var safety = Math.max(0, restockNum(document.getElementById('restockSafety').value, 0));
-  var lines = [['SKU','30天销量','日销量','交期X','现货','在途','在途到货日','现货售罄日','断货天数','断货损失件数','库存耗尽日','最晚下单日','距今天数','补货间隔','安全天数','建议补货量'].join(',')];
+  var leads = restockLeads();
+  var lines = [['地区','SKU','30天销量','日销量','交期X','交期来源','现货','在途','在途到货日','现货售罄日','断货天数','断货损失件数','库存耗尽日','最晚下单日','距今天数','补货间隔','安全天数','建议补货量'].join(',')];
   restockRows.forEach(function(r) {
-    var c = restockCalc(r, today, safety);
+    var c = restockCalc(r, today, safety, leads);
     if (!c) return;
-    lines.push([restockCsvCell(r.name), r.sales30, c.daily.toFixed(2), r.lead, r.onhand, r.transit,
+    lines.push([RESTOCK_REGIONS[c.region] || c.region, restockCsvCell(r.name), r.sales30, c.daily.toFixed(2), c.lead, c.leadSource, r.onhand, r.transit,
       r.transitDate, restockFull(c.onhandOut), c.gapDays, c.gapQty, restockFull(c.endDay),
       restockFull(c.orderBy), c.daysToOrder, r.interval, safety, c.qty].join(','));
   });
@@ -11011,11 +11068,17 @@ function restockExportCsv() {
 function restockCopyAll() {
   var today = restockParseDate(document.getElementById('restockToday').value) || new Date();
   var safety = Math.max(0, restockNum(document.getElementById('restockSafety').value, 0));
+  var leads = restockLeads();
   var lines = [];
-  restockRows.forEach(function(r, i) {
-    var c = restockCalc(r, today, safety);
-    if (!c) return;
-    lines.push((r.name || ('SKU ' + (i+1))) + '：最晚 ' + restockFull(c.orderBy) + ' 下单，补 ' + c.qty + ' 件；日销 ' + c.daily.toFixed(1) + '，库存耗尽 ' + restockFull(c.endDay) + (c.gapDays > 0 ? '（当前断货 ' + c.gapDays + ' 天）' : ''));
+  ['us','uk','eu'].forEach(function(region) {
+    var items = [];
+    restockRows.forEach(function(r, i) {
+      if ((r.region || 'us') !== region) return;
+      var c = restockCalc(r, today, safety, leads);
+      if (!c) return;
+      items.push('  ' + (r.name || ('SKU ' + (i+1))) + '：最晚 ' + restockFull(c.orderBy) + ' 下单，补 ' + c.qty + ' 件' + (c.gapDays > 0 ? '（断货 ' + c.gapDays + ' 天）' : ''));
+    });
+    if (items.length) lines.push((RESTOCK_REGIONS[region] || region) + '：\n' + items.join('\n'));
   });
   var text = lines.join('\n');
   if (!text) { document.getElementById('restockSaveStatus').textContent = '没有可复制的结果'; return; }
