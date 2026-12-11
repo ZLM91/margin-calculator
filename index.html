@@ -2432,9 +2432,10 @@ function switchTab(tab) {
   document.getElementById('tab-tiktok').classList.toggle('active', tab === 'tiktok');
   document.getElementById('tab-profit').classList.toggle('active', tab === 'profit');
   document.getElementById('tab-fbt').classList.toggle('active', tab === 'fbt');
-  document.getElementById('tab-de-freight').classList.toggle('active', tab === 'de-freight');
   document.getElementById('tab-commission').classList.toggle('active', tab === 'commission');
   document.getElementById('tab-restock').classList.toggle('active', tab === 'restock');
+  var deFreightTab = document.getElementById('tab-de-freight');
+  if (deFreightTab) deFreightTab.classList.toggle('active', tab === 'de-freight');
   if (tab === 'restock') { restockInit(); }
   if (tab === 'repurchase' && repurchaseOrders.length > 0) {
     renderRepurchaseDashboard();
